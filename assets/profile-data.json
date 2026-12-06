@@ -1,6 +1,6 @@
 {
   "username": "Rkomi98",
-  "updated_on": "2026-12-05",
+  "updated_on": "2026-12-06",
   "public_repositories": 37,
   "source_repositories": 32,
   "followers": 18,
@@ -22,38 +22,6 @@
   "calendar": {
     "totalContributions": 1345,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-11-30",
-            "contributionCount": 5
-          },
-          {
-            "date": "2025-12-01",
-            "contributionCount": 1
-          },
-          {
-            "date": "2025-12-02",
-            "contributionCount": 4
-          },
-          {
-            "date": "2025-12-03",
-            "contributionCount": 2
-          },
-          {
-            "date": "2025-12-04",
-            "contributionCount": 12
-          },
-          {
-            "date": "2025-12-05",
-            "contributionCount": 10
-          },
-          {
-            "date": "2025-12-06",
-            "contributionCount": 9
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -1715,6 +1683,14 @@
           {
             "date": "2026-12-05",
             "contributionCount": 1
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-12-06",
+            "contributionCount": 0
           }
         ]
       }
