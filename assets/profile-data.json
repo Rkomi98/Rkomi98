@@ -1,6 +1,6 @@
 {
   "username": "Rkomi98",
-  "updated_on": "2026-12-06",
+  "updated_on": "2026-12-07",
   "public_repositories": 37,
   "source_repositories": 32,
   "followers": 18,
@@ -20,7 +20,7 @@
   },
   "no_detected_language": 3,
   "calendar": {
-    "totalContributions": 1345,
+    "totalContributions": 1302,
     "weeks": [
       {
         "contributionDays": [
@@ -1690,6 +1690,10 @@
         "contributionDays": [
           {
             "date": "2026-12-06",
+            "contributionCount": 0
+          },
+          {
+            "date": "2026-12-07",
             "contributionCount": 0
           }
         ]
